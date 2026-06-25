@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "rn-ogreniyorum",
-    "slug": "rn-ogreniyorum",
+    "name": "noted",
+    "slug": "noted",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
